@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!--
+*** CRITICAL FIX: Change OutputType from 'Library' to 'Exe' *** This tells the compiler to create an executable application.
+-->
+    <OutputType>Exe</OutputType>
+
+    <!-- Assuming .NET 8, adjust if necessary -->
+    <TargetFramework>net8.0</TargetFramework>
+
+
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+MANDATORY: Ensure these OpenTK packages are included for the game to run.
+(Versions may vary, these are based on typical usage.)
+-->
+    <PackageReference Include="OpenTK" Version="4.8.2" />
+    <PackageReference Include="OpenTK.Windowing.Desktop" Version="4.8.2" />
+    <PackageReference Include="OpenTK.Graphics" Version="4.8.2" />
+    <PackageReference Include="OpenTK.Mathematics" Version="4.8.2" />
+  </ItemGroup>
+
+</Project>
